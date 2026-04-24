@@ -6,8 +6,6 @@ venv/
 .ipynb_checkpoints/
 .jupyter/
 
-# Artefatos gerados
-output/
 
 # Python
 __pycache__/
