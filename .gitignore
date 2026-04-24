@@ -1,0 +1,20 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Artefatos gerados
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
